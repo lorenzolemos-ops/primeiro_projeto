@@ -11,3 +11,9 @@ p{
     font-size: 60px;
     text-align: center;
 }
+img{
+    width: 20%;
+    margin-left: 760px;
+    border: 5px groove red;
+    border-bottom: 10px groove orange;
+}
