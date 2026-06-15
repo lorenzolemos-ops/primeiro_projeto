@@ -8,7 +8,7 @@ h1{
 }
 p{
     color: rgb(255, 255, 255);
-    font-size: 60px;
+    font-size: 25px;
     text-align: center;
 }
 img{
@@ -16,4 +16,9 @@ img{
     margin-left: 760px;
     border: 5px groove red;
     border-bottom: 10px groove orange;
+}
+.imghtml{
+    width: 25%;
+    margin-left: 760px;
+    border: 10px solid green;
 }
